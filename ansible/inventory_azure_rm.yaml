@@ -1,0 +1,9 @@
+plugin: azure.azcollection.azure_rm
+auth_source: cli
+conditional_groups:
+  linux: "'linux' in tags.ansible_group"
+  windows: "'windows' in tags.ansible_group"
+#auth_source: auto
+include_powerstate: false
+
+

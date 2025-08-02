@@ -1,0 +1,15 @@
+**/.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+terraform/*.tfbackend
+terraform/*.tfbackend.local
+*.tfvars
+*.tfvars.json
+
+!.terraform.lock.hcl
+
+*.retry
+*.log
+__pycache__/
+*.pyc

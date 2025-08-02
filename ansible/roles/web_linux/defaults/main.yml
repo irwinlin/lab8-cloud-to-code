@@ -1,0 +1,4 @@
+---
+# defaults file for web_linux
+linux_site_title: "NGINX on {{ansible_hostname}}"
+linux_enable_ufw: false

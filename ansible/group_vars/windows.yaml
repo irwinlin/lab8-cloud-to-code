@@ -1,0 +1,8 @@
+ansible_user: azureuser
+ansible_password: P@ssw0rd!ChangeMe
+ansible_connection: winrm
+ansible_port: 5985
+ansible_winrm_transport: ntlm
+ansible_winrm_server_cert_validation: ignore
+
+

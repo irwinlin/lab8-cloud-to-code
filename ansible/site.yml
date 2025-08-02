@@ -1,0 +1,10 @@
+- name: Harden & deploy NGINX on Ubuntu
+  hosts: linux
+  become: true
+  roles:
+   - web_linux # installs nginx, configures ufw
+
+- name: Enable IIS Default Site
+  hosts: windows
+  roles:
+   - web_windows # uses win_iis_website module11.

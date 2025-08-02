@@ -1,0 +1,7 @@
+---
+# handlers file for web_windows
+
+- name: restart iis
+  ansible.windows.win_service:
+    name: W3SVC
+    state: restarted
